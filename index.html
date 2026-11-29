@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Six Months of Us</title>
+  <meta name="theme-color" content="#FFF8F2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- Opening gift screen -->
+  <section id="intro" class="intro">
+    <div class="intro-bg" id="introBg"></div>
+    <div class="intro-hearts" aria-hidden="true"></div>
+    <div class="intro-inner">
+      <p class="label">A little story about us</p>
+      <h1>Six Months<br>of Us</h1>
+      <p class="script">for my <span data-name></span></p>
+      <p class="dates">28 · 05 · 2026 &nbsp;—&nbsp; 28 · 11 · 2026</p>
+      <button id="openBtn" class="btn">Open our story ♡</button>
+    </div>
+  </section>
+
+  <main id="story">
+    <header class="opening reveal">
+      <p class="label">Our story</p>
+      <p class="opening-quote" id="openingQuote"></p>
+      <div class="counter">
+        <div><span id="cDays">0</span><small>days</small></div>
+        <div><span id="cHours">0</span><small>hours</small></div>
+        <div><span id="cMins">0</span><small>minutes</small></div>
+      </div>
+      <p class="counter-note">…and counting, since you said yes.</p>
+      <div class="scroll-cue" aria-hidden="true">↓</div>
+    </header>
+
+    <div id="chapters"></div>
+
+    <section class="loves">
+      <p class="label reveal">Things I love about you</p>
+      <h2 class="reveal">Tap a card</h2>
+      <div class="love-grid" id="loveGrid"></div>
+    </section>
+
+    <section class="letter-wrap">
+      <article class="letter reveal">
+        <p class="letter-top">For the woman who became my favourite person</p>
+        <h2 class="script big">To my <span data-name></span></h2>
+        <div id="letterBody"></div>
+        <p class="signoff script">Forever yours ♡</p>
+      </article>
+    </section>
+
+    <section class="finale">
+      <figure class="final-photo reveal">
+        <img id="finalImg" alt="Us, laughing among the bougainvillea">
+      </figure>
+      <h2 class="reveal">Happy Six Months,<br><span class="script big" >My <span data-name></span></span></h2>
+      <button id="lastBtn" class="btn ghost reveal">One last thing…</button>
+      <div id="lastReveal" class="last-reveal" hidden>
+        <p class="last-line" id="lastLine"></p>
+        <p class="beginning">And this is only the beginning of our story.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lb-close" aria-label="Close">×</button>
+    <div class="lb-stage"></div>
+  </div>
+
+  <button id="musicBtn" class="music" aria-label="Play music" hidden>♪</button>
+  <audio id="song" loop preload="none"></audio>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
